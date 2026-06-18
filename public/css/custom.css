@@ -1,0 +1,23 @@
+/* =======================================
+   Card: Tampilan Bersih & Luas
+   ======================================= */
+.card {
+    background-color: #f8f9fa;            /* Warna latar belakang lembut */
+    border: none;                         /* Hapus border default */
+    border-radius: 10px !important;        /* Sudut membulat */
+    box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,.075) !important; /* Shadow lembut */
+    margin-bottom: 25px;                   /* Jarak bawah */
+}
+
+/* =======================================
+   Tabel: Lebih Lega
+   ======================================= */
+.table th, 
+.table td {
+    padding: 1.25rem 1rem !important;      /* Padding besar */
+    vertical-align: middle !important;     /* Teks vertikal rata tengah */
+}
+
+/* =======================================
+   Fix Linter: Menetralkan properti
+   ======================================= */
